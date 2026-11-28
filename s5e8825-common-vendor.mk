@@ -132,6 +132,9 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libOpenCL_so_1 \
     vendor_lib64_libOpenCL_so_1_1
 
+PRODUCT_COPY_FILES += \
+    vendor/samsung/s5e8825-common/proprietary/vendor/firmware/gnss.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gnss.bin
+
 ifeq ($(TARGET_HAS_RIL),true)
 
 PRODUCT_COPY_FILES += \
