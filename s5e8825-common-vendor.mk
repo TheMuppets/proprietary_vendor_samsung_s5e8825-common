@@ -60,7 +60,6 @@ PRODUCT_PACKAGES += \
     libcommon \
     libcommon_graphgen_export \
     libcrane_compiler \
-    libcryptx \
     libdove_compiler \
     libdpuhdr10p_8825 \
     libeden_model \
