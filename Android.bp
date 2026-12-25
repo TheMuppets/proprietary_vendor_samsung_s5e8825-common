@@ -2534,7 +2534,8 @@ prebuilt_etc_xml {
 }
 
 cc_prebuilt_binary {
-    name: "rild",
+    name: "rild.s5e8825",
+    stem: "rild",
     owner: "samsung",
     target: {
         android_arm64: {
